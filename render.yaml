@@ -13,7 +13,6 @@ services:
   - type: web
     name: shebashift-web
     runtime: static
-    plan: free
     rootDir: frontend
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
