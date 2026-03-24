@@ -1,6 +1,8 @@
 # Python
 .venv/
 backend/.venv/
+backend/**/*.pyc
+backend/**/__pycache__/
 backend/__pycache__/
 backend/.pytest_cache/
 backend/.mypy_cache/
@@ -10,6 +12,8 @@ backend/htmlcov/
 # Node
 frontend/node_modules/
 frontend/dist/
+frontend/*.tsbuildinfo
+frontend/build-output.log
 
 # Env
 .env
