@@ -1,16 +1,19 @@
 services:
   - type: web
     name: shebashift-api
-    env: python
+    runtime: python
+    plan: free
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
     envVars:
       - key: APP_ENV
         value: production
   - type: web
     name: shebashift-web
-    env: static
+    runtime: static
+    plan: free
     rootDir: frontend
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
